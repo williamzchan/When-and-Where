@@ -1,0 +1,59 @@
+.
+├── .env.local
+├── .eslintrc.json
+├── .gitignore
+├── drizzle.config.ts
+├── local.db
+├── next-env.d.ts
+├── next.config.mjs
+├── package-lock.json
+├── package.json
+├── postcss.config.mjs
+├── PROJECT_STRUCTURE.txt
+├── public
+│   └── favicon.svg.png
+├── README-sprint1.md
+├── README-sprint2.md
+├── README.md
+├── src
+│   ├── app
+│   │   ├── api
+│   │   │   └── events
+│   │   │       ├── [id]
+│   │   │       │   ├── availability
+│   │   │       │   ├── join
+│   │   │       │   └── route.ts
+│   │   │       └── route.ts
+│   │   ├── event
+│   │   │   └── [id]
+│   │   │       └── page.tsx
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components
+│   │   ├── event-form
+│   │   │   └── EventForm.tsx
+│   │   ├── grid
+│   │   │   ├── AvailabilityGrid.tsx
+│   │   │   ├── GridCell.tsx
+│   │   │   ├── HeatmapGrid.tsx
+│   │   │   └── TimeLabels.tsx
+│   │   └── ui
+│   │       ├── NameEntry.tsx
+│   │       └── ShareLink.tsx
+│   ├── db
+│   │   ├── client.ts
+│   │   ├── queries.ts
+│   │   └── schema.ts
+│   ├── lib
+│   │   ├── heatmap.ts
+│   │   ├── mock-data.ts
+│   │   ├── slots.test.ts
+│   │   ├── slots.ts
+│   │   └── validate.ts
+│   └── types
+│       └── index.ts
+├── tailwind.config.ts
+└── tsconfig.json
+
+18 directories, 39 files
