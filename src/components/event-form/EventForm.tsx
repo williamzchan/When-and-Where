@@ -2,7 +2,7 @@
 
 import { useState, useId } from 'react';
 import { useRouter } from 'next/navigation';
-import type { Event, EventFormValues } from '@/types';
+import type { EventFormValues } from '@/types';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 

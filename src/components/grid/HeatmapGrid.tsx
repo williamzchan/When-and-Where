@@ -79,7 +79,7 @@ export function HeatmapGrid({ event, participants }: HeatmapGridProps) {
           </div>
         </div>
 
-        {/* Tooltip panel — shows who's free at the hovered slot */}
+        {/* Tooltip panel — shows who&apos;s free at the hovered slot */}
         <div className="w-44 shrink-0">
           {hoveredSlot !== null ? (
             <div className="rounded-lg border border-gray-200 bg-white p-3 shadow-sm">
@@ -105,7 +105,7 @@ export function HeatmapGrid({ event, participants }: HeatmapGridProps) {
           ) : (
             <div className="rounded-lg border border-dashed border-gray-200 p-3">
               <p className="text-[11px] text-gray-400">
-                Hover a slot to see who's free
+                Hover a slot to see who&apos;s free
               </p>
             </div>
           )}

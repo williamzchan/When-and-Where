@@ -42,9 +42,9 @@ export default function EventPage() {
   // ─── State ──────────────────────────────────────────────────────────────────
   const [event, setEvent] = useState<Event | null>(null);
   const [apiParticipants, setApiParticipants] = useState<ApiParticipant[]>([]);
-  const [overlapMap, setOverlapMap] = useState<Record<string, number>>({});
+  const [, setOverlapMap] = useState<Record<string, number>>({});
   const [participantName, setParticipantName] = useState<string | null>(null);
-  const [participantId, setParticipantId] = useState<string | null>(null);
+  const [, setParticipantId] = useState<string | null>(null);
   const [editToken, setEditToken] = useState<string | null>(null);
   const [mySlots, setMySlots] = useState<Set<number>>(new Set());
   const [tab, setTab] = useState<Tab>('mine');

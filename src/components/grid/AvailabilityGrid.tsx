@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState, useCallback, useEffect } from 'react';
+import { useRef, useEffect } from 'react';
 import { allDayLabels, slotsPerDay, positionToSlot, numDays } from '@/lib/slots';
 import { TimeLabels } from './TimeLabels';
 import { AvailabilityCell } from './GridCell';
